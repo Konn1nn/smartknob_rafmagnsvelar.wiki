@@ -28,5 +28,6 @@
 ## Tue 27. march
 - Repairs on the third knob were finished and it was tuned to the correct functionality.
 - Repairs on the first knob were finished .....
+![Image of Ásdís diary](https://github.com/Konn1nn/smartknob_rafmagnsvelar/blob/main/Images/dagbok.jpg)
 
 
