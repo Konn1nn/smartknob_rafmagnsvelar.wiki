@@ -15,6 +15,9 @@
 - Started writing the paper on this project.
 - The assembly of the second knob was started.
 
+## Thu 25. march (Ásdís Erla Erlingsdóttir)
+- 
+
 ## Wed 26. march (Daníel Orrason)
 - Continued on with the paper as well as the assembly of the second knob.
 - When the second knob's firmware was flashed and the knob tested, we noticed the haptics were working as expected. At this point we figured that there must have been some issue with the motor in the first assebly. However, the screen on the second assembly smoked due to a short circuit in the soldering of the flat-cable for the screen.
