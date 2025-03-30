@@ -16,7 +16,7 @@
 - The assembly of the second knob was started.
 
 ## Thu 25. march (Ásdís Erla Erlingsdóttir)
-- 
+- ![Image of Ásdís diary](https://github.com/Konn1nn/smartknob_rafmagnsvelar/blob/main/Images/dagbok.jpg)
 
 ## Wed 26. march (Daníel Orrason)
 - Continued on with the paper as well as the assembly of the second knob.
@@ -28,6 +28,6 @@
 ## Tue 27. march
 - Repairs on the third knob were finished and it was tuned to the correct functionality.
 - Repairs on the first knob were finished .....
-![Image of Ásdís diary](https://github.com/Konn1nn/smartknob_rafmagnsvelar/blob/main/Images/dagbok.jpg)
+
 
 
